@@ -1,0 +1,7 @@
+Cluster,Culmen Length (mm),Culmen Depth (mm),Flipper Length (mm),Body Mass (g),Delta 15 N (o/oo),Delta 13 C (o/oo),Count,Dominant Species (Post-Hoc)
+0,40.11,18.99,191.92,3995.67,8.88,-25.87,75,Adelie
+1,49.24,15.65,221.18,5429.62,8.3,-26.17,65,Gentoo
+2,43.76,17.67,189.72,3486.5,9.29,-24.69,50,Chinstrap
+3,45.56,14.24,212.71,4679.74,8.19,-26.2,58,Gentoo
+4,50.46,19.31,199.38,3976.35,9.43,-24.52,37,Chinstrap
+5,37.11,17.56,188.46,3360.09,8.63,-26.03,57,Adelie

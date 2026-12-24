@@ -1,0 +1,10 @@
+Model,Category,Clusters,Noise,Silhouette (↑),Davies-Bouldin (↓),Calinski-Harabasz (↑),Post-Hoc Species ARI,Best Params
+OPTICS (Bonus),Bonus (Newer),6,86,0.491,0.7859,262.71,0.5744,"{'min_samples': 12, 'xi': 0.03}"
+DBSCAN (GridSearchCV),Core (Tuned),6,76,0.4848,0.8052,260.97,0.5527,"{'eps': 1.0, 'min_samples': 10}"
+DBSCAN,Core (Baseline),6,76,0.4848,0.8052,260.97,0.5527,"{'eps': 1.0, 'min_samples': 10}"
+K-Means,Core (Baseline),6,0,0.4165,0.9255,249.27,0.4803,"{'n_clusters': 6, 'init': 'k-means++'}"
+K-Means (GridSearchCV),Core (Tuned),6,0,0.4165,0.9255,249.27,0.4803,"{'init': 'k-means++', 'n_clusters': 6, 'n_init': 10}"
+GMM (GridSearchCV),Core (Tuned),6,0,0.4162,0.925,249.19,0.4772,"{'covariance_type': 'spherical', 'n_components': 6}"
+Gaussian Mixture (GMM),Core (Baseline),6,0,0.4162,0.925,249.19,0.4772,"{'n_components': 6, 'covariance_type': 'spherical'}"
+Agglomerative Hierarchical,Core (Baseline),6,0,0.4135,0.9223,245.61,0.4979,"{'n_clusters': 6, 'linkage': 'ward'}"
+Agglomerative (GridSearchCV),Core (Tuned),6,0,0.4135,0.9223,245.61,0.4979,"{'linkage': 'ward', 'n_clusters': 6}"
