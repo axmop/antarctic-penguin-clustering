@@ -74,8 +74,7 @@ penguin-clustering/
 │   └── cluster_profiles.csv              # Per-cluster biological averages
 ├── app.py                                # Member 6: Interactive Streamlit GUI (+2 Bonus)
 ├── run_pipeline.py                       # Master script to run all steps end-to-end
-├── requirements.txt
-└── TEAM_GIT_GUIDE.md                     # Step-by-step Git branch/PR guide for all 6 members
+└── requirements.txt
 ```
 
 ---
