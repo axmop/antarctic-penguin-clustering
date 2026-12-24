@@ -12,7 +12,7 @@
 | 1 | محمد محمود مبروك | `931240317` | `feat/eda` — Exploratory Data Analysis |
 | 2 | محمد محمود سيد هريدى | `931240316` | `feat/preprocessing` — Data Cleaning & Preprocessing Pipeline |
 | 3 | محمد محمود ابراهيم | `931240315` | `feat/kmeans-hierarchical` — K-Means & Agglomerative Hierarchical |
-| 4 | عبدالله محمد علي سيد *(Team Leader)* | `931260074` | `feat/dbscan-gmm` — DBSCAN & Gaussian Mixture Models (GMM) |
+| 4 | عبدالله محمد علي سيد  | `931260074` | `feat/dbscan-gmm` — DBSCAN & Gaussian Mixture Models (GMM) |
 | 5 | محمد علي عزازي علي | `931240313` | `feat/tuning-evaluation` — `GridSearchCV` Tuning & Evaluation |
 | 6 | مالك احمد محمد جمعة | `931240288` | `feat/bonus-and-gui` — Bonus Newer Model (OPTICS — Upgraded DBSCAN) |
 
